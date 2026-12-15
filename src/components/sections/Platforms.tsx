@@ -37,7 +37,10 @@ const platformStyles: Record<
 
 export function Platforms() {
   return (
-    <section id="platforms" className="section-padding">
+    <section
+      id="platforms"
+      className="section-padding bg-white dark:bg-slate-900/50"
+    >
       <div className="mx-auto max-w-6xl">
         <SectionHeading
           eyebrow="Coding Profiles"

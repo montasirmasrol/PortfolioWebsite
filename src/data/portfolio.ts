@@ -1,25 +1,33 @@
 export const personal = {
   name: "Montasir Chowdhury Masrol",
   heroGreeting: "Hi, I am Montasir Chowdhury Masrol.",
+  currentRole: "AI Intern @ BIAI",
   email: "montasir.masrol@gmail.com",
+  avatarUrl: "/Masrol.jpg",
   title:
-    "Computer Science graduate, full-stack developer, and AI enthusiast with experience in web development, mobile app development, project management, sales, and problem solving.",
+    "Computer Science graduate, AI Intern at BIAI, and full-stack developer building LLM-powered SaaS products, modern web applications, and cross-platform mobile apps.",
   location: "Dhaka, Bangladesh",
   linkedIn: "https://www.linkedin.com/in/montasirmasrol",
   resumeUrl: "/Masrol.pdf",
   resumeDownloadName: "Montasir_Chowdhury_Masrol_Resume.pdf",
   tagline:
-    "Building practical software at the intersection of full-stack development, mobile applications, artificial intelligence, and problem solving.",
+    "Building practical software at the intersection of artificial intelligence, full-stack SaaS development, mobile applications, and problem solving.",
   bio: [
-    "I am Montasir Chowdhury Masrol, a Computer Science graduate from BRAC University with hands-on experience in full-stack web development, mobile app development, and problem solving. I enjoy building practical software solutions using technologies such as Python, PHP, JavaScript, Django, React, Flutter, Firebase, MySQL, PostgreSQL, SQLite, and REST APIs.",
-    "My interests include artificial intelligence, machine learning, scalable web applications, mobile applications, and secure software systems. Alongside my technical background, I am currently gaining professional experience as a Project Management & Sales Executive, where I work on project coordination, client communication, proposal preparation, sales strategy, and business development.",
-    "I am passionate about combining technical skills, communication, and analytical thinking to build useful products and contribute to impactful software projects.",
+    "I am Montasir Chowdhury Masrol, a Computer Science graduate from BRAC University and currently an AI Intern at the Bangladesh Institute of Artificial Intelligence (BIAI). I focus on building practical, production-minded software that combines modern full-stack engineering with applied machine learning and LLM capabilities.",
+    "Across web, mobile, and AI projects, I work with Next.js, TypeScript, React, Python, Django, Flutter, Supabase, PostgreSQL, Firebase, and the OpenAI API. At BIAI, I contribute to AI-driven SaaS products and in-house software projects from planning through delivery.",
+    "I enjoy turning complex requirements into clean, structured, and reliable products—whether that means extracting structured intelligence from unstructured customer messages, designing responsive dashboards, or solving algorithmic challenges.",
   ],
   interests: [
-    "Full-Stack Development",
+    "AI & LLM-Powered Applications",
+    "Full-Stack SaaS Development",
     "Mobile App Development",
-    "Artificial Intelligence & Machine Learning",
     "Problem Solving & Competitive Programming",
+  ],
+  highlights: [
+    { label: "Current Role", value: "AI Intern @ BIAI" },
+    { label: "Projects Built", value: "6+ Shipped" },
+    { label: "Certifications", value: "12 Verified" },
+    { label: "Education", value: "B.Sc. in CS · BRACU" },
   ],
 };
 
@@ -41,56 +49,85 @@ export const education: EducationEntry[] = [
   },
   {
     school: "Milestone College",
-    degree: "HSC",
+    degree: "Higher Secondary Certificate (HSC)",
     group: "Science",
     year: "2020",
   },
   {
     school: "Monipur High School",
-    degree: "SSC",
+    degree: "Secondary School Certificate (SSC)",
     group: "Science",
     year: "2018",
   },
 ];
 
-export const experience = [
+export type ExperienceEntry = {
+  company: string;
+  shortName?: string;
+  role: string;
+  period: string;
+  location: string;
+  current?: boolean;
+  tags: string[];
+  bullets: string[];
+};
+
+export const experience: ExperienceEntry[] = [
   {
-    company: "ALHRI AGENCY",
-    role: "Project Management & Sales Executive",
-    period: "May 2026 – Present",
+    company: "BIAI (Bangladesh Institute of Artificial Intelligence)",
+    shortName: "BIAI",
+    role: "AI Intern",
+    period: "Nov 2026 – Present",
     location: "Dhaka, Bangladesh",
+    current: true,
+    tags: ["Machine Learning", "LLM Integration", "AI SaaS", "In-House Projects"],
     bullets: [
-      "Coordinate project activities, timelines, and communication between clients and internal teams to support smooth project delivery.",
-      "Assist in preparing project proposals, progress updates, and client-facing documentation.",
-      "Support sales strategy, client acquisition, and business development initiatives.",
-      "Communicate with stakeholders to understand requirements, maintain relationships, and identify new opportunities.",
-      "Combine technical understanding with business communication to support solution-based project planning and delivery.",
+      "Work on AI projects, including building and integrating machine learning and LLM-based features.",
+      "Contribute to SaaS project development, working on AI-powered features for software-as-a-service products.",
+      "Take part in in-house project development, collaborating with the team from planning through delivery.",
     ],
   },
 ];
 
 export const skillCategories = [
   {
-    title: "Languages",
-    skills: ["Python", "PHP", "JavaScript", "HTML", "CSS", "SQL", "Dart"],
+    title: "AI & Machine Learning",
+    icon: "sparkles",
+    skills: [
+      "OpenAI API",
+      "LLM Integration",
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Structured Data Extraction",
+      "Data Analysis",
+    ],
   },
   {
-    title: "Frameworks & Libraries",
+    title: "Languages",
+    icon: "code",
+    skills: ["TypeScript", "JavaScript", "Python", "PHP", "SQL", "Dart", "HTML", "CSS"],
+  },
+  {
+    title: "Frameworks & UI",
+    icon: "layers",
     skills: [
+      "Next.js",
+      "React",
       "Django",
       "Django REST Framework",
-      "React",
-      "Next.js",
       "Flutter",
       "Tailwind CSS",
+      "shadcn/ui",
       "Framer Motion",
     ],
   },
   {
     title: "Databases & Backend",
+    icon: "database",
     skills: [
-      "MySQL",
+      "Supabase",
       "PostgreSQL",
+      "MySQL",
       "SQLite",
       "Firebase Realtime Database",
       "Firebase Authentication",
@@ -98,37 +135,27 @@ export const skillCategories = [
     ],
   },
   {
-    title: "AI, Data Science & CS Concepts",
+    title: "CS Fundamentals",
+    icon: "cpu",
     skills: [
-      "Artificial Intelligence",
-      "Machine Learning",
-      "Data Analysis",
       "Data Structures",
       "Algorithms",
       "Problem Solving",
+      "Role-Based Access Control",
+      "Web Security",
     ],
   },
   {
-    title: "Tools & Platforms",
+    title: "Tools & Deployment",
+    icon: "wrench",
     skills: [
       "Git",
       "GitHub",
+      "Vercel",
       "Firebase",
       "VS Code",
       "PythonAnywhere",
-      "Vercel",
       "InfinityFree",
-    ],
-  },
-  {
-    title: "Business & Professional Skills",
-    skills: [
-      "Project Management",
-      "Sales Strategy",
-      "Client Communication",
-      "Proposal Preparation",
-      "Business Development",
-      "Team Collaboration",
     ],
   },
 ];
@@ -174,33 +201,45 @@ export const certificates = [
     url: "https://www.hackerrank.com/certificates/03161230a02a",
   },
   {
+    title: "Introduction to LLMs in Python",
+    issuer: "DataCamp",
+    category: "AI & LLMs",
+    url: "https://www.datacamp.com/statement-of-accomplishment/course/62ce35770e479b77da7d64abf5b6a125d3780eea?raw=1",
+  },
+  {
+    title: "Elements of AI",
+    issuer: "University of Helsinki",
+    category: "AI & LLMs",
+    url: "https://certificates.mooc.fi/validate/ckhz2degoch",
+  },
+  {
     title: "REST API (Intermediate)",
     issuer: "HackerRank",
-    category: "REST APIs",
+    category: "Backend & APIs",
     url: "https://www.hackerrank.com/certificates/0121c0964c14",
   },
   {
     title: "SQL (Advanced)",
     issuer: "HackerRank",
-    category: "SQL",
+    category: "Databases",
     url: "https://www.hackerrank.com/certificates/b6c3debe306d",
   },
   {
     title: "Problem Solving (Intermediate)",
     issuer: "HackerRank",
-    category: "Problem Solving",
+    category: "Algorithms",
     url: "https://www.hackerrank.com/certificates/b5b3ce672480",
   },
   {
     title: "React (Basic)",
     issuer: "HackerRank",
-    category: "React",
+    category: "Frontend",
     url: "https://www.hackerrank.com/certificates/891a6c50807b",
   },
   {
     title: "JavaScript (Basic)",
     issuer: "HackerRank",
-    category: "JavaScript",
+    category: "Frontend",
     url: "https://www.hackerrank.com/certificates/ec68b935e859",
   },
   {
@@ -208,18 +247,6 @@ export const certificates = [
     issuer: "freeCodeCamp",
     category: "Python",
     url: "https://www.freecodecamp.org/certification/montasirmasrol/python-v9",
-  },
-  {
-    title: "Elements of AI",
-    issuer: "University of Helsinki",
-    category: "Artificial Intelligence",
-    url: "https://certificates.mooc.fi/validate/ckhz2degoch",
-  },
-  {
-    title: "Introduction to LLMs in Python",
-    issuer: "DataCamp",
-    category: "Machine Learning",
-    url: "https://www.datacamp.com/statement-of-accomplishment/course/62ce35770e479b77da7d64abf5b6a125d3780eea?raw=1",
   },
   {
     title: "Python (Basic)",
@@ -230,30 +257,69 @@ export const certificates = [
   {
     title: "Problem Solving (Basic)",
     issuer: "HackerRank",
-    category: "Problem Solving",
+    category: "Algorithms",
     url: "https://www.hackerrank.com/certificates/446c200c48bd",
   },
   {
     title: "CSS (Basic)",
     issuer: "HackerRank",
-    category: "CSS",
+    category: "Frontend",
     url: "https://www.hackerrank.com/certificates/d4093c73c690",
   },
 ];
 
-export const projects = [
+export type ProjectCategory = "AI & SaaS" | "Full-Stack" | "Mobile" | "Security";
+
+export type ProjectEntry = {
+  title: string;
+  subtitle: string;
+  category: ProjectCategory;
+  featured?: boolean;
+  description: string;
+  highlights: string[];
+  tech: string[];
+  github: string;
+  liveDemo?: string;
+};
+
+export const projects: ProjectEntry[] = [
   {
-    title: "Danew Ecommerce",
+    title: "SmartCRM",
+    subtitle: "AI-Powered Enquiry Intelligence & Pipeline SaaS",
+    category: "AI & SaaS",
+    featured: true,
     description:
-      "Developed a responsive ecommerce web application with product browsing, modern UI components, and a user-friendly shopping experience. The project focuses on frontend design, clean navigation, responsive layouts, and practical ecommerce workflows.",
-    tech: ["React", "Next.js", "Tailwind CSS", "Vercel", "Responsive UI"],
-    github: "https://github.com/montasirmasrol/DanewEcommerce",
-    liveDemo: "https://danew-ecommerce.vercel.app/",
+      "Built an AI-powered CRM platform that transforms incoming unstructured messages into structured enquiry records and automatically generates weekly executive summaries, paired with an interactive SaaS dashboard and pipeline view.",
+    highlights: [
+      "Extracts structured enquiry details (client info, intent, and key requirements) from incoming messages using server-side OpenAI API integration.",
+      "Automatically generates weekly summaries to surface trends, lead activity, and actionable pipeline insights.",
+      "Features a responsive SaaS workspace with a collapsible sidebar, analytics dashboard (Recharts), enquiries workspace, and stage-based pipeline view.",
+      "Backed by Supabase PostgreSQL & Auth with strict server-only data/AI route boundaries and Zod input validation.",
+    ],
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "OpenAI API",
+      "shadcn/ui",
+      "Recharts",
+      "Zod",
+    ],
+    github: "https://github.com/montasirmasrol/biai-smart-crm",
+    liveDemo: "https://biai-smart-crm-nine.vercel.app/",
   },
   {
     title: "My Legal Advisor",
+    subtitle: "Role-Based Legal Consultation Web Platform",
+    category: "Full-Stack",
     description:
-      "Built a role-based legal consultation web platform connecting users with lawyers for online and offline appointments. The system includes appointment booking, lawyer/user workflows, REST API integration, automated email notifications, Google Meet link generation, real-time messaging, and admin account management.",
+      "Built a role-based legal consultation web platform connecting users with lawyers for online and offline appointments, complete with automated notifications, Google Meet links, and real-time messaging.",
+    highlights: [
+      "Separate role-based workflows for clients, lawyers, and administrators.",
+      "Appointment scheduling with automated email notifications and Google Meet link generation.",
+      "REST API integration and real-time messaging built with Django REST Framework.",
+    ],
     tech: [
       "Python",
       "Django",
@@ -267,17 +333,31 @@ export const projects = [
     liveDemo: "https://masrol12345.pythonanywhere.com/",
   },
   {
-    title: "Car Workshop",
+    title: "Danew Ecommerce",
+    subtitle: "Modern Responsive Storefront Application",
+    category: "Full-Stack",
     description:
-      "Developed a car workshop management website to support service browsing, customer interaction, and workshop-related workflows. The project demonstrates practical web development skills using PHP, database-driven features, and deployment on a live hosting platform.",
-    tech: ["PHP", "MySQL", "HTML", "CSS", "JavaScript", "InfinityFree"],
-    github: "https://github.com/montasirmasrol/CarWorkshop",
-    liveDemo: "https://carworkshop.infinityfree.io/",
+      "Developed a responsive ecommerce web application with clean product browsing, modular UI components, and streamlined shopping workflows deployed on Vercel.",
+    highlights: [
+      "Responsive storefront layout with intuitive category and product discovery.",
+      "Reusable React and Tailwind CSS UI components optimized for desktop and mobile.",
+      "Deployed with Next.js on Vercel for fast page loads and clean navigation.",
+    ],
+    tech: ["React", "Next.js", "Tailwind CSS", "Vercel", "Responsive UI"],
+    github: "https://github.com/montasirmasrol/DanewEcommerce",
+    liveDemo: "https://danew-ecommerce.vercel.app/",
   },
   {
     title: "My Legal Advisor Mobile App",
+    subtitle: "Cross-Platform Flutter & Firebase Legal App",
+    category: "Mobile",
     description:
-      "Developed a cross-platform mobile application using Flutter and Firebase to support appointment booking and communication between users and lawyers. The app includes role-based authentication, real-time database integration, and separate workflows for users, lawyers, and administrators.",
+      "Developed a cross-platform mobile application using Flutter and Firebase to support appointment booking and real-time communication between users and lawyers.",
+    highlights: [
+      "Role-based authentication and access control for users, lawyers, and admins.",
+      "Real-time booking and messaging powered by Firebase Realtime Database.",
+      "Consistent cross-platform experience built with Flutter and Dart.",
+    ],
     tech: [
       "Flutter",
       "Dart",
@@ -288,9 +368,31 @@ export const projects = [
     github: "https://github.com/montasirmasrol/MyLegalAdvisorApp",
   },
   {
-    title: "CSE447 Secure Authentication System",
+    title: "Car Workshop",
+    subtitle: "Service & Customer Management Web App",
+    category: "Full-Stack",
     description:
-      "Built a secure authentication-based web application as part of the CSE447 course, focusing on user data protection and secure login workflows. The project implemented password hashing, salting, and encrypted user data handling to strengthen account security and reduce common authentication risks.",
+      "Developed a database-driven car workshop management website supporting service browsing, customer interactions, and workshop operations.",
+    highlights: [
+      "Service catalog and booking workflows backed by PHP and MySQL.",
+      "Dynamic customer-facing interface with JavaScript and responsive styling.",
+      "Deployed live on InfinityFree hosting.",
+    ],
+    tech: ["PHP", "MySQL", "HTML", "CSS", "JavaScript", "InfinityFree"],
+    github: "https://github.com/montasirmasrol/CarWorkshop",
+    liveDemo: "https://carworkshop.infinityfree.io/",
+  },
+  {
+    title: "CSE447 Secure Authentication System",
+    subtitle: "Security-Focused Web Authentication Architecture",
+    category: "Security",
+    description:
+      "Built a secure authentication web application focusing on user data protection, defensive login workflows, and cryptographic best practices.",
+    highlights: [
+      "Implemented salted password hashing to protect credentials against rainbow table attacks.",
+      "Added encrypted user data handling to reduce common authentication vulnerabilities.",
+      "Designed around secure software engineering principles for the CSE447 security course.",
+    ],
     tech: [
       "Authentication",
       "Password Hashing",
@@ -337,9 +439,9 @@ export type NavLink = {
 export const navLinks: NavLink[] = [
   { href: "#home", label: "Home" },
   { href: "#about", label: "About" },
-  { href: "#skills", label: "Skills" },
-  { href: "#projects", label: "Projects" },
   { href: "#experience", label: "Experience" },
+  { href: "#projects", label: "Projects" },
+  { href: "#skills", label: "Skills" },
   { href: "#education", label: "Education" },
   { href: "#certificates", label: "Certificates" },
   { href: "#contact", label: "Contact" },

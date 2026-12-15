@@ -18,13 +18,19 @@ const robotoMono = Roboto_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Montasir Chowdhury Masrol | Portfolio",
+  title: "Montasir Chowdhury Masrol | AI & Full-Stack Developer",
   description:
-    "Portfolio of Montasir Chowdhury Masrol — Computer Science graduate, full-stack developer, and AI enthusiast with experience in web development, mobile app development, project management, and problem solving.",
+    "Portfolio of Montasir Chowdhury Masrol — Computer Science graduate, AI Intern at BIAI, and full-stack developer building LLM-powered SaaS products, web applications, and mobile apps.",
   keywords: [
     "Montasir Chowdhury Masrol",
     "portfolio",
+    "AI Intern",
+    "BIAI",
     "full-stack developer",
+    "Next.js",
+    "TypeScript",
+    "Supabase",
+    "OpenAI API",
     "React",
     "Django",
     "Flutter",
@@ -32,9 +38,9 @@ export const metadata: Metadata = {
     "BRAC University",
   ],
   openGraph: {
-    title: "Montasir Chowdhury Masrol | Portfolio",
+    title: "Montasir Chowdhury Masrol | AI & Full-Stack Developer",
     description:
-      "Computer Science graduate, full-stack developer, and AI enthusiast based in Dhaka, Bangladesh.",
+      "Computer Science graduate, AI Intern at BIAI, and full-stack developer based in Dhaka, Bangladesh.",
     type: "website",
     locale: "en_US",
   },
